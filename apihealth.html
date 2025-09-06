@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Display</title>
+</head>
+<body>
+
+    <table>
+        <thead><tr><th>Id</th><th>English Topic</th></tr></thead>
+        <tbody data-api-type="topic" data-api-lang="en"></tbody>
+    </table>
+      
+    <script>
+    (function() {
+        var tbody = document.querySelector('tbody[data-api-type="topic"][data-api-lang="en"]');
+        function getContent() {
+            var xhr = new XMLHttpRequest();
+            var url = "https://health.gov/myhealthfinder/api/v3/itemlist.json";
+            xhr.open("GET", url);
+            xhr.send();
+            xhr.onload = function() {
+                var tr, td;
+                var responseHtml = xhr.responseText; // Assuming HTML response
+                var parser = new DOMParser();
+                var doc = parser.parseFromString(responseHtml, 'text/html');
+                var items = doc.querySelectorAll('.item'); // Adjust selector based on actual HTML structure
+                items.forEach(function(item) {
+                    tr = document.createElement("tr");
+                    td = document.createElement("td");
+                    td.innerHTML = item.getAttribute('data-id');
+                    tr.appendChild(td);
+                    td = document.createElement("td");
+                    td.innerHTML = item.getAttribute('data-title');
+                    tr.appendChild(td);
+                    tbody.appendChild(tr);
+                });
+            };
+        };
+        getContent(); // Fetch data for API 25
+    })();
+    </script>
+    
+</body>
+</html>

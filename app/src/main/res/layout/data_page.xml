@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/rectangle_7"
+        android:layout_width="wrap_content"
+        android:layout_height="300dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="-0dp"
+        android:background="@drawable/redborder"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/rectangle_8"
+        android:layout_width="180dp"
+        android:layout_height="120dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="-200dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/uppper_logo"
+        android:elevation="5dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+    <ImageView
+        android:id="@+id/ellipse_2"
+        android:layout_width="120dp"
+        android:layout_height="140dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="-240dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="150dp"
+        android:src="@drawable/ppnobg_prev_ui"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+    <TextView
+        android:id="@+id/john_doe"
+        android:layout_width="138dp"
+        android:layout_height="18dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="70dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="178dp"
+        android:text="@string/john_doe"
+        android:textAppearance="@style/john_doe"
+        android:gravity="top"
+        android:fontFamily="sans-serif"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+    <TextView
+        android:id="@+id/id_abcde789"
+        android:layout_width="138dp"
+        android:layout_height="18dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="70dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="200dp"
+        android:text="@string/id_abcde789"
+        android:textAppearance="@style/id_abcde789"
+        android:gravity="top"
+        android:textColor="@color/white"
+        android:fontFamily="sans-serif"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        />
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/data"
+        android:layout_width="390dp"
+        android:layout_height="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="850dp"
+        android:elevation="15dp"
+        app:cardCornerRadius="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="62dp"
+            android:layout_height="43dp"
+            android:layout_marginLeft="24dp"
+            android:layout_marginBottom="37dp"
+            android:layout_marginTop="5dp"
+            android:src="@drawable/home" />
+
+        <ImageView
+            android:layout_width="62dp"
+            android:layout_height="43dp"
+            android:layout_marginLeft="150dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="37dp"
+            android:src="@drawable/user" />
+
+        <ImageView
+            android:layout_width="62dp"
+            android:layout_height="43dp"
+            android:layout_marginLeft="280dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="37dp"
+            android:src="@drawable/bell" />
+    </androidx.cardview.widget.CardView>
+
+    <View
+        android:id="@+id/rectangle_1"
+        android:layout_width="404dp"
+        android:layout_height="2dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="-10dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="400dp"
+        android:background="@drawable/rectangle_1"
+        android:elevation="5dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+
+    <TextView
+        android:id="@+id/age_"
+        android:layout_width="138dp"
+        android:layout_height="18dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="165dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="320dp"
+        android:text="@string/age_"
+        android:textAppearance="@style/age_"
+        android:gravity="top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+
+    <TextView
+        android:id="@+id/years_old"
+        android:layout_width="138dp"
+        android:layout_height="18dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="60dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="360dp"
+        android:text="@string/years_old"
+        android:textAppearance="@style/years_old"
+        android:gravity="right|top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <TextView
+
+    android:layout_width="138dp"
+    android:layout_height="18dp"
+    android:layout_alignParentLeft="true"
+    android:layout_marginLeft="-25dp"
+    android:layout_alignParentTop="true"
+    android:layout_marginTop="320dp"
+    android:text="User ID:"
+    android:textAppearance="@style/age_"
+    android:gravity="top"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintHorizontal_bias="0.268"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    />
+
+
+    <TextView
+        android:layout_width="138dp"
+        android:layout_height="18dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="-140dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="360dp"
+        android:text="ABCD890"
+        android:textAppearance="@style/years_old"
+        android:gravity="right|top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+    <TextView
+
+        android:layout_width="138dp"
+        android:layout_height="18dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="315dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="320dp"
+        android:text="Blood Type"
+        android:textAppearance="@style/age_"
+        android:gravity="top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <TextView
+        android:layout_width="138dp"
+        android:layout_height="18dp"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="170dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="360dp"
+        android:text="O"
+        android:textAppearance="@style/years_old"
+        android:gravity="right|top"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="180dp"
+        android:layout_height="190dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="-60dp"
+        android:layout_marginTop="430dp"
+        android:background="@drawable/rectangle_9"
+        android:elevation="15dp"
+        app:cardCornerRadius="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+
+            android:layout_width="150dp"
+            android:layout_height="152dp"
+            android:src="@drawable/bprate"
+            android:layout_marginLeft="10dp"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+        <TextView
+            android:layout_width="111dp"
+            android:layout_height="60dp"
+            android:text="Heart Rate"
+            android:textColor="@color/black"
+            android:fontFamily="sans-serif"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp"
+            android:textSize="17sp"
+            />
+        <TextView
+            android:layout_width="111dp"
+            android:layout_height="60dp"
+            android:text="65 BPM"
+            android:textColor="@color/primaryColor"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif"
+            android:layout_marginLeft="100dp"
+            android:layout_marginTop="160dp"
+            android:textSize="15sp"
+            />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="180dp"
+        android:layout_height="190dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="210dp"
+        android:layout_marginTop="430dp"
+        android:background="@drawable/rectangle_9"
+        android:elevation="15dp"
+        app:cardCornerRadius="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+
+            android:layout_width="150dp"
+            android:layout_height="152dp"
+            android:src="@drawable/bprate"
+            android:layout_marginLeft="10dp"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+        <TextView
+            android:layout_width="111dp"
+            android:layout_height="60dp"
+            android:text="Consume"
+            android:textColor="@color/black"
+            android:fontFamily="sans-serif"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp"
+            android:textSize="17sp"
+            />
+        <TextView
+            android:layout_width="111dp"
+            android:layout_height="60dp"
+            android:text="94.5 KCAL"
+            android:textColor="@color/primaryColor"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif"
+            android:layout_marginLeft="100dp"
+            android:layout_marginTop="160dp"
+            android:textSize="15sp"
+            />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="180dp"
+        android:layout_height="190dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="-60dp"
+        android:layout_marginTop="650dp"
+        android:background="@drawable/rectangle_9"
+        android:elevation="15dp"
+        app:cardCornerRadius="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+
+            android:layout_width="150dp"
+            android:layout_height="152dp"
+            android:src="@drawable/bprate"
+            android:layout_marginLeft="10dp"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+        <TextView
+            android:layout_width="111dp"
+            android:layout_height="60dp"
+            android:text="Weight"
+            android:textColor="@color/black"
+            android:fontFamily="sans-serif"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp"
+            android:textSize="17sp"
+            />
+        <TextView
+            android:layout_width="111dp"
+            android:layout_height="60dp"
+            android:text="55.6 KG"
+            android:textColor="@color/primaryColor"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif"
+            android:layout_marginLeft="100dp"
+            android:layout_marginTop="160dp"
+            android:textSize="15sp"
+            />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="180dp"
+        android:layout_height="190dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="210dp"
+        android:layout_marginTop="650dp"
+        android:background="@drawable/rectangle_9"
+        android:elevation="15dp"
+        app:cardCornerRadius="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.268"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+
+            android:layout_width="150dp"
+            android:layout_height="152dp"
+            android:src="@drawable/bprate"
+            android:layout_marginLeft="10dp"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            />
+        <TextView
+            android:layout_width="111dp"
+            android:layout_height="60dp"
+            android:text="Glucose"
+            android:textColor="@color/black"
+            android:fontFamily="sans-serif"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp"
+            android:textSize="17sp"
+            />
+        <TextView
+            android:layout_width="111dp"
+            android:layout_height="60dp"
+            android:text="6.2 MMOL/L"
+            android:textColor="@color/primaryColor"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif"
+            android:layout_marginLeft="80dp"
+            android:layout_marginTop="160dp"
+            android:textSize="15sp"
+            />
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

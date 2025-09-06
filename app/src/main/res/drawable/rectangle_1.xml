@@ -1,0 +1,20 @@
+<!-- drawable/rectangle_1.xml -->
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="404dp"
+    android:height="2dp"
+    android:viewportWidth="404"
+    android:viewportHeight="2"
+    >
+    <group>
+        <clip-path
+            android:pathData="M1 0H403C403.552 0 404 0.447715 404 1C404 1.55228 403.552 2 403 2H1C0.447715 2 0 1.55228 0 1C0 0.447715 0.447715 0 1 0Z"
+            />
+        <path
+            android:pathData="M0 0V2H404V0"
+            android:fillColor="#F5F5F5"
+            />
+    </group>
+</vector>
+

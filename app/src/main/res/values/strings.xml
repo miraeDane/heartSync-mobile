@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">HeartSync_Mobile</string>
+    <string name="patientID">Patient ID</string>
+    <string name="firstName">First Name</string>
+    <string name="lastName">Last Name</string>
+    <string name="middleName">Middle Name</string>
+    <string name="john_doe">
+        John Doe
+    </string>
+    <!-- strings.xml -->
+    <string name="id_abcde789">
+        ID: ABCDE7890
+    </string>
+
+    <!-- strings.xml -->
+    <string name="data">
+        Data
+    </string>
+    <!-- strings.xml -->
+    <string name="age_">
+        Age:
+    </string>
+
+
+    <!-- strings.xml -->
+    <string name="years_old">
+        45 years old
+    </string>
+
+
+</resources>
